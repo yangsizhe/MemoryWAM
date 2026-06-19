@@ -12,7 +12,7 @@
 
 <div id="top" align="center">
 
-[![arXiv](https://img.shields.io/badge/arXiv-XXXX.XXXXX-red)](https://arxiv.org/abs/XXXX.XXXXX)
+[![arXiv](https://img.shields.io/badge/arXiv-2606.20562-red)](http://arxiv.org/abs/2606.20562)
 [![Homepage](https://img.shields.io/badge/Homepage-%F0%9F%8C%90-blue)](https://yangsizhe.github.io/MemoryWAM/)
 
 </div>
@@ -101,7 +101,7 @@ If you find our work helpful, please cite:
 @article{yang2026memorywam,
   title={MemoryWAM: Efficient World Action Modeling with Persistent Memory},
   author={Yang, Sizhe and Mu, Juncheng and Wei, Tianming and Lu, Chenhao and Li, Xiaofan and Xu, Linning and Xue, Zhengrong and Yuan, Zhecheng and Lin, Dahua and Pang, Jiangmiao and Xu, Huazhe},
-  journal={arXiv preprint arXiv:XXXX.XXXXX},
+  journal={arXiv preprint arXiv:2606.20562},
   year={2026}
 }
 ```
